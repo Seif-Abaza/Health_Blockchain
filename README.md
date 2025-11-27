@@ -1,8 +1,8 @@
-# AI Health Chains - Senior Blockchain Engineer Assessment
+# HealthChain
 
 ## Overview
 
-Welcome to the AI Health Chains blockchain engineering assessment. This assessment is designed to evaluate your expertise in building enterprise-grade blockchain systems for healthcare data management. You will be working with a permissioned blockchain infrastructure that handles patient records, consent management, and AI diagnostic results.
+HealthChain is an integrated health data management project using blockchain. An enterprise-grade blockchain (permissioned blockchain) system was developed to manage patient records, track data approvals, and record diagnostic results using artificial intelligence in a secure and transparent manner.
 
 ## Project Structure
 
@@ -221,4 +221,5 @@ This assessment is designed to take approximately 8-12 hours for a senior blockc
 ---
 
 **Good luck! We're excited to see what you build.**
+
 
